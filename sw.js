@@ -1,11 +1,12 @@
-const CACHE_NAME = 'math-app-v1';
+const CACHE_NAME = 'math-app-v2';
 const ASSETS_TO_CACHE = [
     './',
     './index.html',
     './style.css',
     './script.js',
     './dino.png',
-    './icon.png',
+    './icon-192.png',
+    './icon-512.png',
     './manifest.json'
 ];
 
